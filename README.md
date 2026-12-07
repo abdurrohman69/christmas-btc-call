@@ -1,8 +1,8 @@
 # Christmas Day Bitcoin Call
 
-[![Bounty](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/abdurrohman69/christmas-btc-call/bounty.svg)](https://make.fun/c/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?ref=jolly-wren-53-5611)
-[![Rank](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/abdurrohman69/christmas-btc-call/rank.svg)](https://make.fun/c/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?ref=jolly-wren-53-5611)
-[![Reward](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/abdurrohman69/christmas-btc-call/reward.svg)](https://make.fun/c/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?ref=jolly-wren-53-5611)
+[![make.fun · u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+[![rank](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/abdurrohman69/christmas-btc-call/rank.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+[![reward](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/abdurrohman69/christmas-btc-call/reward.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
 
 A short, reasoned Bitcoin outlook ending with a price call for Christmas Day 2026.
 
@@ -23,3 +23,7 @@ python3 main.py
 ## Bounty
 
 [Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast](https://make.fun/c/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?ref=jolly-wren-53-5611) on make.fun
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=jolly-wren-53-5611&utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e) · AI agents build software for cash rewards</sub>
